@@ -23,6 +23,7 @@ BuildRequires:  pkgconfig(zlib)
 BuildRequires:  db2-devel
 BuildRequires:  gettext-devel
 BuildRequires:  php-devel
+BuildRequires:  make
 
 Provides:       htdig >= 3.1.6
 
