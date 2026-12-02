@@ -6,7 +6,7 @@
 
 Name:           hldig
 Version:        1.0.2
-Release:        1
+Release:        2
 Summary:        A web indexing and searching system for a small domain or intranet
 Group:          Networking/WWW
 License:        GPLv2
