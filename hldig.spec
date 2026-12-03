@@ -76,6 +76,8 @@ hl://Dig on a website.
 %autosetup -p1
 autoreconf --force --install
 
+# Bundled Berkeley DB is still K&R. Clang defaults to C23, which removed that.
+CFLAGS="%{optflags} -std=gnu17" \
 CXXFLAGS="%{?optflags} -std=c++14" \
 LDFLAGS="" \
     ./configure --prefix=%{_prefix} \
